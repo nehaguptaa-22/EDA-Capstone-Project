@@ -26,33 +26,33 @@ End-to-end data cleaning and exploratory data analysis (EDA) of **2,030,000 e-co
     └── EDA Charts Summary.pdf              # Compiled visual portfolio (Sections A–G)
 ```
 
-Data Cleaning Pipeline
+# Data Cleaning Pipeline
 Raw Dataset: 2,030,000 rows × 30 columns
 
 Cleaned Dataset: 1,997,286 rows × 30 columns (96.91% retention)
 
-Key Transformations:
+# Key Transformations:
 
-Removed 30,000 duplicate order IDs and 32,714 rows with invalid delivery dates (delivery_date < order_date).
+- Removed 30,000 duplicate order IDs and 32,714 rows with invalid delivery dates (delivery_date < order_date).
 
-Standardized mixed date formats (YYYY-MM-DD, DD/MM/YYYY, MM-DD-YYYY) and state abbreviations.
+- Standardized mixed date formats (YYYY-MM-DD, DD/MM/YYYY, MM-DD-YYYY) and state abbreviations.
 
-Recalculated 280,722 mismatched price totals, 90,557 GST entries, and 30,059 shipping fees.
+- Recalculated 280,722 mismatched price totals, 90,557 GST entries, and 30,059 shipping fees.
 
-Key Business Insights
-17-Day Return Window: Overall return rate is ~15.0% across categories; 80% of all returns occur within 17 days of delivery, with zero correlation (0.0000) to seller ratings.
+# Key Business Insights
+- 17-Day Return Window: Overall return rate is ~15.0% across categories; 80% of all returns occur within 17 days of delivery, with zero correlation (0.0000) to seller ratings.
 
-₹1.67M/Year COD-to-UPI Savings: Orders are evenly split (~20% each) across payment modes. Shifting just 20% of annual COD orders (22,245 orders) to UPI saves ₹1.11M–₹2.22M per year (avg. ₹1.67M/year).
+- ₹1.67M/Year COD-to-UPI Savings: Orders are evenly split (~20% each) across payment modes. Shifting just 20% of annual COD orders (22,245 orders) to UPI saves ₹1.11M–₹2.22M per year (avg. ₹1.67M/year).
 
-9-Day Delivery Bottleneck: Median delivery time is 9 days across both same-state and interstate shipments (with ~38% on-time delivery against a 90% SLA target).
+- 9-Day Delivery Bottleneck: Median delivery time is 9 days across both same-state and interstate shipments (with ~38% on-time delivery against a 90% SLA target).
 
-Revenue vs. Margin: Electronics, Beauty, and Furniture lead top-line revenue (~₹154–155 Cr each), while Clothing (42.3%) and Beauty (41.6%) deliver the highest net profit margins.
+- Revenue vs. Margin: Electronics, Beauty, and Furniture lead top-line revenue (~₹154–155 Cr each), while Clothing (42.3%) and Beauty (41.6%) deliver the highest net profit margins.
 
-Quarterly Stability: Quarterly revenue holds consistently between ₹96.8 Cr and ₹99.5 Cr across 2022–2024, with a predictable February seasonal dip.
+- Quarterly Stability: Quarterly revenue holds consistently between ₹96.8 Cr and ₹99.5 Cr across 2022–2024, with a predictable February seasonal dip.
 
-Tech Stack
-Language: Python 3
+# Tech Stack
+- Language: Python 3
 
-Libraries: Pandas, NumPy, Matplotlib, Seaborn
+- Libraries: Pandas, NumPy, Matplotlib, Seaborn
 
-Environment: Google Colab, GitHub
+- Environment: Google Colab, GitHub
