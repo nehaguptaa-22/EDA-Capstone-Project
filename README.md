@@ -23,7 +23,8 @@ End-to-end data cleaning and exploratory data analysis (EDA) of **2,030,000 e-co
     ├── Data Cleaning Report.pdf            # Before/after audit & data quality summary
     ├── Exploratory Data Analysis Report.pdf # Detailed analysis across Sections A–H
     ├── Executive Summary.pdf               # Core metrics & 90-day action plan
-    └── EDA Charts Summary.pdf              # Compiled visual portfolio (Sections A–G) '''
+    └── EDA Charts Summary.pdf              # Compiled visual portfolio (Sections A–G)
+```
 
 Data Cleaning Pipeline
 Raw Dataset: 2,030,000 rows × 30 columns
